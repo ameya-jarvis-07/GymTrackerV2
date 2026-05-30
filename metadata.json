@@ -1,0 +1,6 @@
+{
+  "name": "Gym Tracker",
+  "description": "A complete Gym Tracker app featuring progress visualizations, personalized workout routines, social sharing, and optional Gemini-powered custom routine generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

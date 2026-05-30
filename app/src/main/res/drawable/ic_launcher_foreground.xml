@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Dumbbell Grip Handle bar, centered (from x=28 to 80, y=50 to 58) -->
+    <path
+        android:fillColor="#FF29B6F6"
+        android:pathData="M34,51h40v6h-40z" />
+
+    <!-- Left Plate Inner Collar -->
+    <path
+        android:fillColor="#FF00E676"
+        android:pathData="M32,46h4v16h-4z" />
+
+    <!-- Left Plate Main Heavy Ring (Outer) -->
+    <path
+        android:fillColor="#FF00E676"
+        android:pathData="M22,38 L30,38 L30,70 L22,70 Z" />
+
+    <!-- Left Plate Secondary Heavy Ring (Inner) -->
+    <path
+        android:fillColor="#FF00E676"
+        android:pathData="M14,41h6v26h-6z" />
+
+    <!-- Right Plate Inner Collar -->
+    <path
+        android:fillColor="#FF00E676"
+        android:pathData="M72,46h4v16h-4z" />
+
+    <!-- Right Plate Main Heavy Ring (Outer) -->
+    <path
+        android:fillColor="#FF00E676"
+        android:pathData="M78,38 L86,38 L86,70 L78,70 Z" />
+
+    <!-- Right Plate Secondary Heavy Ring (Inner) -->
+    <path
+        android:fillColor="#FF00E676"
+        android:pathData="M88,41h6v26h-6z" />
+
+    <!-- Metallic shine highlight on Left & Right plate centers -->
+    <path
+        android:fillColor="#80FFFFFF"
+        android:pathData="M24,40h2v28h-2z" />
+    <path
+        android:fillColor="#80FFFFFF"
+        android:pathData="M80,40h2v28h-2z" />
+
+</vector>
